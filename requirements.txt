@@ -1,6 +1,6 @@
 # Runtime dependencies.
 pydantic>=2.13.5
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 requests>=2.34.2
 
 # --- development / test tooling -----------------------------------------
